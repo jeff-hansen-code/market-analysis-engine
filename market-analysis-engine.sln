@@ -1,4 +1,4 @@
-Microsoft Visual Studio Solution File, Format Version 12.00
+﻿Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.5.2.0
 MinimumVisualStudioVersion = 10.0.40219.1
@@ -7,6 +7,10 @@ EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "api", "api", "{F5770A5D-1764-CA48-906B-8D098984A6C2}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MarketAnalysis.Api", "backend\api\MarketAnalysis.Api\MarketAnalysis.Api.csproj", "{F42A0CF4-8205-535C-C243-293AE2044B67}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "pipelines", "pipelines", "{2632F2C7-B63F-489A-8C55-86344308A031}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MarketAnalysis_Functions", "backend\pipelines\MarketAnalysis.Functions\MarketAnalysis_Functions.csproj", "{8CD4F832-1FA5-4957-9143-2A4F4C5CBD7B}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -18,6 +22,10 @@ Global
 		{F42A0CF4-8205-535C-C243-293AE2044B67}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{F42A0CF4-8205-535C-C243-293AE2044B67}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{F42A0CF4-8205-535C-C243-293AE2044B67}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8CD4F832-1FA5-4957-9143-2A4F4C5CBD7B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8CD4F832-1FA5-4957-9143-2A4F4C5CBD7B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8CD4F832-1FA5-4957-9143-2A4F4C5CBD7B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8CD4F832-1FA5-4957-9143-2A4F4C5CBD7B}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -25,6 +33,8 @@ Global
 	GlobalSection(NestedProjects) = preSolution
 		{F5770A5D-1764-CA48-906B-8D098984A6C2} = {1AE8ACA6-933B-BF2A-3671-3E2EAC007D16}
 		{F42A0CF4-8205-535C-C243-293AE2044B67} = {F5770A5D-1764-CA48-906B-8D098984A6C2}
+		{2632F2C7-B63F-489A-8C55-86344308A031} = {1AE8ACA6-933B-BF2A-3671-3E2EAC007D16}
+		{8CD4F832-1FA5-4957-9143-2A4F4C5CBD7B} = {2632F2C7-B63F-489A-8C55-86344308A031}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {7595C7C6-86B9-4E22-B5DA-226AAB9C7024}
